@@ -5,7 +5,7 @@ export const styles = StyleSheet.create({
   halfBlue: { flex: 1, backgroundColor: "#1976d2" },
   halfWhite: { flex: 1, backgroundColor: "#fff" },
   welcomeContainer: { position: "absolute", top: "15%", left: 20, right: 20, alignItems: "center" },
-  loginCard: { position: "absolute", top: "40%", left: "10%", right: "10%", backgroundColor: "#fff", borderWidth: 1, borderColor: "#a7a7a7", borderRadius: 16, padding: 20,},
+  loginCard: { position: "absolute", top: "35%", left: "10%", right: "10%", backgroundColor: "#fff", borderWidth: 1, borderColor: "#a7a7a7", borderRadius: 16, paddingHorizontal: 20, paddingTop: 50, paddingBottom: 50},
   title: { fontSize: 26, fontWeight: "bold", color: "#fff", textAlign: "center", marginBottom: 8 },
   subtitle: { fontSize: 16, color: "#e0e0e0", textAlign: "center" },
   inputContainer: { width: "100%", marginBottom: 15 },
