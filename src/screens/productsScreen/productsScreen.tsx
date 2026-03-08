@@ -12,12 +12,12 @@ export default function ProductsScreen() {
     <Tab.Navigator>
 
       <Tab.Screen
-        name="Masculino"
+        name="Produtos Masculinos"
         component={MensProducts}
       />
 
       <Tab.Screen
-        name="Feminino"
+        name="Produtos Femininos"
         component={WomensProducts}
       />
 

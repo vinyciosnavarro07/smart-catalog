@@ -62,7 +62,7 @@ export default function ProductDetailsScreen() {
             </Text>
 
             <Text style={styles.rating}>
-                ⭐ Avaliação: {product.rating}
+                Avaliação: {product.rating}⭐
             </Text>
 
         </View>

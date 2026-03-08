@@ -12,9 +12,6 @@ export const styles = StyleSheet.create({
     height:250,
     resizeMode:"cover",
     marginBottom:20,
-    borderWidth:2,
-    borderColor:"#1976d2",
-    borderRadius:125
   },
   title:{
     fontSize:22,

@@ -3,7 +3,7 @@ import { styles } from "./styles";
 import { useState } from "react";
 import { useRouter } from "expo-router";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { MaterialIcons } from '@expo/vector-icons'; // ícone padrão
+import { MaterialIcons } from '@expo/vector-icons';
 
 export default function LoginScreen() {
 
@@ -11,7 +11,7 @@ export default function LoginScreen() {
 
   const [userName, setUserName] = useState("");
   const [password, setPassword] = useState("");
-  const [showPassword, setShowPassword] = useState(false); // controla visibilidade da senha
+  const [showPassword, setShowPassword] = useState(false);
   const [errors, setErrors] = useState<{ userName?: boolean; password?: boolean }>({});
 
   const handleLogin = async () => {
@@ -39,7 +39,6 @@ export default function LoginScreen() {
 
       <View style={styles.loginCard}>
 
-        {/* Username */}
         <View style={styles.inputContainer}>
           <Text style={styles.inputLabel}>Username</Text>
           <TextInput
@@ -56,7 +55,6 @@ export default function LoginScreen() {
           )}
         </View>
 
-        {/* Password */}
         <View style={styles.inputContainer}>
           <Text style={styles.inputLabel}>Senha</Text>
           <View style={{ position: "relative" }}>
