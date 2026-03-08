@@ -1,50 +1,210 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# 📱 Catálogo Interativo Mobile com Listagem de Produtos por Categoria
 
-## Get started
+## 📌 Descrição do Projeto
 
-1. Install dependencies
+Este projeto consiste no desenvolvimento de um aplicativo mobile utilizando **React Native com Expo**, com o objetivo de apresentar um catálogo de produtos de uma loja virtual.
 
-   ```bash
-   npm install
-   ```
+A aplicação consome dados de uma **API REST externa**, exibindo produtos organizados por categorias masculinas e femininas. O usuário pode navegar entre as telas, visualizar detalhes dos produtos e realizar logout da aplicação.
 
-2. Start the app
+O projeto foi desenvolvido como atividade da disciplina **Mobile Development**, aplicando conceitos de consumo de APIs, navegação entre telas e organização de componentes em aplicações mobile.
 
-   ```bash
-   npx expo start
-   ```
+----------
 
-In the output, you'll find options to open the app in a
+# 🚀 Tecnologias Utilizadas
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+As seguintes tecnologias foram utilizadas no desenvolvimento do projeto:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+-   **React Native**
+    
+-   **Expo**
+    
+-   **Axios** (consumo de API REST)
+    
+-   **Expo Router / React Navigation**
+    
+-   **TypeScript**
+    
+-   **React Hooks**
+    
 
-## Get a fresh project
+API utilizada:
 
-When you're ready, run:
+-   [https://dummyjson.com/docs](https://dummyjson.com/docs)
+    
 
-```bash
-npm run reset-project
-```
+----------
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# 📂 Estrutura do Projeto
 
-## Learn more
+A organização do projeto segue uma separação de responsabilidades entre telas, componentes e serviços.
 
-To learn more about developing your project with Expo, look at the following resources:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+├── app
+│   ├── index.tsx
+│   ├── products.tsx
+│   ├── productsDetails.tsx
+│   └── settings.tsx
+│
+├── src
+│   ├── components
+│   │   └── ProductCard
+│   │
+│   ├── screens
+│   │   ├── loginScreen
+│   │   ├── productsScreen
+│   │   ├── productDetailsScreen
+│   │   └── settingScreen
+│   │
+│   └── services
+│       └── api.ts
+│
+└── assets
+    └── screenshots
 
-## Join the community
+Essa estrutura facilita a manutenção e reutilização de componentes.
 
-Join our community of developers creating universal apps.
+----------
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# ⚙️ Funcionalidades
+
+O aplicativo possui as seguintes funcionalidades:
+
+✔ Tela de **Login** com validação de campos  
+✔ **Listagem de produtos por categoria**  
+✔ Consumo de API externa utilizando **Axios**  
+✔ Exibição de produtos em formato de **cards**  
+✔ **Tela de detalhes do produto** com informações completas  
+✔ Navegação entre telas  
+✔ **Logout funcional** com limpeza dos dados armazenados
+
+----------
+
+# 📱 Telas do Aplicativo
+
+## 🔐 Tela de Login
+
+Permite ao usuário acessar o aplicativo através de um login simulado com validação de campos.
+
+📷 Print da tela:
+
+![Tela de Login](assets/screenshots/login.png)
+
+----------
+
+## 🛍️ Tela de Listagem de Produtos
+
+Exibe os produtos organizados por categorias masculinas e femininas.
+
+Os produtos são obtidos da API:
+
+https://dummyjson.com/products/category/{categoria}
+
+📷 Print da tela:
+
+![Tela de inicial de listagem](assets/screenshots/produtos.png)
+
+----------
+
+## 📄 Tela de Detalhes do Produto
+
+Ao clicar em um produto, o usuário é direcionado para uma tela que apresenta:
+
+-   Nome do produto
+    
+-   Imagem
+    
+-   Descrição
+    
+-   Preço
+    
+-   Desconto
+    
+
+A API utilizada para obter os detalhes é:
+
+https://dummyjson.com/products/{id}
+
+📷 Print da tela:
+
+![detalhes de produto](assets/screenshots/detalhesProdutos.png)
+
+----------
+
+## ⚙️ Tela de Configurações / Logout
+
+Permite que o usuário saia da conta e retorne para a tela de login, limpando os dados armazenados localmente.
+
+📷 Print da tela:
+
+![Tela de Configurações](assets/screenshots/configuracoes.png)
+
+----------
+
+# ▶️ Como Executar o Projeto
+
+Siga os passos abaixo para rodar o projeto localmente.
+
+### 1️⃣ Clonar o repositório
+
+git clone https://github.com/vinyciosnavarro07/smart-catalog.git
+
+----------
+
+### 2️⃣ Acessar a pasta do projeto
+
+cd smart-catalog
+
+----------
+
+### 3️⃣ Instalar as dependências
+
+npm install
+
+ou
+
+yarn install
+
+----------
+
+### 4️⃣ Executar o projeto
+
+npx expo start
+
+Depois disso será possível rodar o aplicativo:
+
+-   no **emulador Android**
+    
+-   no **simulador iOS**
+    
+-   no **Expo Go no celular**
+    
+-   ou no **navegador (Web)**
+    
+
+----------
+
+# 🎯 Objetivo do Projeto
+
+O objetivo deste projeto é aplicar na prática os conceitos de desenvolvimento mobile com React Native, incluindo:
+
+-   consumo de APIs REST
+    
+-   navegação entre telas
+    
+-   organização de componentes
+    
+-   manipulação de estados
+    
+-   boas práticas de estruturação de projetos
+    
+
+----------
+
+# 👨‍💻 Autor
+
+Desenvolvido por:
+
+**Vincyios Navarro**
+
+Disciplina: **Mobile Development**
